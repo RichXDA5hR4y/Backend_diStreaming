@@ -93,7 +93,6 @@ Berikut adalah beberapa endpoint utama yang tersedia:
 | `GET` | `/api/movies` | Mendapatkan daftar semua film |
 | `GET` | `/api/movies/{id}` | Mendapatkan detail film berdasarkan ID |
 
-*(Disarankan untuk menyertakan link dokumentasi Postman jika ada)*
 
 ## 👤 Author
 
