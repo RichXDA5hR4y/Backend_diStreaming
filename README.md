@@ -27,6 +27,12 @@ Teknologi yang digunakan dalam pembangunan backend ini:
 * **API Testing:** Postman / Insomnia
 * **Version Control:** Git & GitHub
 
+## 🗄️ Akses Database
+
+Untuk keperluan demonstrasi dan peninjauan struktur data, database proyek ini di-hosting secara live dan dapat diakses melalui tautan berikut:
+
+> **[Akses phpMyAdmin - db_student7](http://203.194.115.210:8080/index.php?route=/database/structure&db=db_student7)**
+
 ## 📂 Struktur Database (ERD Singkat)
 
 Aplikasi ini menggunakan skema database utama berikut:
