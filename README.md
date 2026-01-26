@@ -22,7 +22,7 @@ Aplikasi sisi server ini dibangun untuk mengelola ekosistem *diStreaming*. Berfu
 Teknologi yang digunakan dalam pembangunan backend ini:
 
 * **Language:** PHP
-* **Framework:** Laravel *(Sesuaikan versinya, misal: v10.x)*
+* **Framework:** Laravel *(Versi 8 sekian)*
 * **Database:** MySQL
 * **API Testing:** Postman / Insomnia
 * **Version Control:** Git & GitHub
